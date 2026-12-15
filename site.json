@@ -3,7 +3,7 @@
   "domain": "perugiacarroattrezzi.it",
   "brand": "Grifo Recupero",
   "phone": "075 369 0272",
-  "address": null,
+  "address": "Via Alessandro Monteneri, 11, 06129 Perugia PG",
   "email": "assistenza@perugiacarroattrezzi.it",
   "nearby": [
     "Corciano",
@@ -13,7 +13,7 @@
     "Deruta",
     "Magione"
   ],
-  "contactStatus": "awaiting_verified_address",
+  "contactStatus": "contact_details_provided",
   "theme": "hill",
   "brandIdentity": {
     "version": 2,
