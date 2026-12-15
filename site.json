@@ -2,7 +2,7 @@
   "city": "Perugia",
   "domain": "perugiacarroattrezzi.it",
   "brand": "Grifo Recupero",
-  "phone": null,
+  "phone": "075 369 0272",
   "address": null,
   "email": "assistenza@perugiacarroattrezzi.it",
   "nearby": [
@@ -13,7 +13,7 @@
     "Deruta",
     "Magione"
   ],
-  "contactStatus": "awaiting_verified_phone_and_address",
+  "contactStatus": "awaiting_verified_address",
   "theme": "hill",
   "brandIdentity": {
     "version": 2,
